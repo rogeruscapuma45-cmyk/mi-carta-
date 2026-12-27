@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Para ti</title>
+  <style>
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background: #140f0c;
+      color: #f4eadc;
+      font-family: Georgia, "Times New Roman", serif;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 28px 18px 80px;
+    }
+    .paper {
+      max-width: 640px;
+      width: 100%;
+      background: #efe3cf;
+      color: #3a291e;
+      padding: 28px 24px;
+      border-radius: 6px;
+      box-shadow: 0 18px 50px rgba(0, 0, 0, 0.65);
+      white-space: pre-wrap;
+      line-height: 1.65;
+      filter: blur(7px);
+      opacity: 0.12;
+      transition: filter 1.8s ease, opacity 1.8s ease;
+    }
+    .paper.revealed {
+      filter: blur(0);
+      opacity: 1;
+    }
+    .candle-btn {
+      margin-top: 24px;
+      padding: 12px 22px;
+      border: 1px solid #d9a76a;
+      background: #2b1d14;
+      color: #ffdca8;
+      border-radius: 999px;
+      font-size: 15px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+  <div id="letter" class="paper">Aquel recuerdo que guardaré en mi corazón
+Creo que no debería escribirte esto, porque, por lo que me dijeron y por lo que he llegado a entender, quizás me odies. Y no te culpo si estuviera en tu lugar, probablemente sentiría lo mismo. Pero, aun así, aquí estoy, escribiendo unas palabras que quizás nunca llegues a comprender del todo.
+Todavía no consigo sacar de mi mente aquel momento en el que me entregaste ese último detalle tuyo. Me quedé en silencio, sin saber qué decir, con tantas palabras atrapadas en la garganta y tantos sentimientos que no sabía cómo expresar. Estaba en shock, y antes de que pudiera pronunciar siquiera una palabra, te fuiste sin decir nada. Quizás aquel silencio fue la respuesta que necesitaba, aunque en ese instante no pudiera entenderlo.
+Aquel día, aunque no lo pareciera, tenía la mente llena de pensamientos. Pasaron por mi cabeza tantos recuerdos, tantos momentos que compartimos, tantas pequeñas cosas que, sin darnos cuenta, terminaron convirtiéndose en algo enorme para mí.
+Y aunque nuestro tiempo juntos haya sido corto, no significa que haya sido insignificante. Porque los meses, las semanas, los días, las horas, los minutos y hasta los segundos que compartí contigo se quedaron guardados en lo más profundo de mi corazón. Quizás para el mundo fueron momentos cualquiera, pero para mí se convirtieron en mis recuerdos más bonitos y favoritos, de esos que el tiempo puede alejar, pero difícilmente borrar.
+Me dijeron alguna vez que las palabras sin acciones no valen nada, y quizás tengan razón. Pero quiero que sepas que, detrás de cada palabra que hoy te escribo, existe una sinceridad que no necesita ser demostrada con promesas. No te escribo para cambiar lo que pasó, ni para pedirte que olvides aquello que te hizo daño. Te escribo porque hay sentimientos que, aunque el tiempo avance, todavía merecen ser expresados.
+
+fecha/04/09/2026
+------------------------------------------
+Fecha/un día/cualquiera/2026
+
+Y ahora que el año está llegando a su fin, sé que habrá cosas de las que me arrepentiré, palabras que debí decir, momentos en los que debí actuar diferente y oportunidades que quizás nunca vuelvan. Pero supongo que de eso también se trata la vida, de equivocarnos, aprender y comprender que algunos errores llegan para enseñarnos a no repetirlos jamás.
+Quizás no podamos regresar a aquellos días, ni volver a ser quienes éramos cuando todo parecía estar bien. Quizás nuestros caminos simplemente debían separarse. Pero si algo tengo claro, es que no me arrepiento de haberte conocido, porque entre tantas personas que pasan por nuestra vida, tú fuiste una de esas pocas que lograron dejar una huella imposible de ignorar.
+Y si algún día llegas a recordar todos los momentos que pasamos, espero que no recuerdes solamente cómo terminó, sino también todo aquello que alguna vez nos hizo sonreír.
+Porque, aunque hoy solo me queden palabras, recuerdos y un silencio que dice más de lo que quisiera, hay algo que el tiempo no podrá cambiar: fuiste parte de una historia que, aunque no tuvo el final que esperaba, siempre tendrá un lugar bonito en mi corazón.</div>
+
+  <button class="candle-btn" onclick="document.getElementById('letter').classList.add('revealed')">
+    Acercar la vela para revelar
+  </button>
+</body>
+</html>
